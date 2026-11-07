@@ -14,4 +14,4 @@ ht-degree: 0%
 
 このチュートリアルでは、クリエイティブテクノロジストのMary Poplinが、いくつかの参考文献からストーリーボードフレームを作成し、短いモーションテストを行い、2つの方向を並べて比較することで、作成する価値のあるものを選ぶ方法を説明します。 チュートリアルを見て、Fireflyボードで試してみましょう。次のビデオで簡単に紹介します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505948?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505977?captions=jpn&quality=12&learn=on&hidetitle=true)

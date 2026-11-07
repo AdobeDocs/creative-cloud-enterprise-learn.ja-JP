@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ホームページが表示されるので、アプリ内を簡単に移動できます。 クイックアクション、テンプレート、季節ごとのデザイン、ブランド、ライブラリ、スケジューラー、チュートリアルなどについて説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426924?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506352?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

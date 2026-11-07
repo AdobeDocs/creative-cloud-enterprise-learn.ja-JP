@@ -33,7 +33,7 @@ ht-degree: 0%
 
 新しいビデオクリップをタイムラインに追加し、長さを調整し、トランジションを追加し、クリップを分割して新しいシーンを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427091?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506271?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

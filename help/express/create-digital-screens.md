@@ -33,4 +33,4 @@ ht-degree: 0%
 
 オフィス用の魅力的なデジタルスクリーンアナウンスを作成する方法について説明します。 Adobe Fireflyを利用したtext-to-templateを使用して、テキストコピー用のスペースがあるパーソナライズされた画像を作成できます。 生成フィルとアニメーションを追加して、このアナウンスをより魅力的にします。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427119?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506316?captions=jpn&quality=12&learn=on&hidetitle=true)

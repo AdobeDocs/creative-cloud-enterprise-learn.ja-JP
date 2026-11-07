@@ -28,7 +28,7 @@ ht-degree: 0%
 
 PNG、JPEG、PDFなど、様々なファイル形式でプロジェクトをダウンロードして共有するオプションについて説明します。 Publishは、webへのプロジェクトの作成やリンクの作成を簡単に行えます。また、ソーシャルメディアへのメディアの投稿をスケジュールして直接共有することもできます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426936?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506163?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

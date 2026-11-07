@@ -14,4 +14,4 @@ ht-degree: 0%
 
 あなたのBロールは数秒の短さで、撮影は終わりました。 何が？ Premiereの拡張生成を使用して、既に用意されているクリップから追加のフッテージを生成し、必要な場所に正確にカットを作成する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505947?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505968?captions=jpn&quality=12&learn=on&hidetitle=true)

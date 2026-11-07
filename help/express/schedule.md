@@ -30,7 +30,7 @@ ht-degree: 0%
 
 instagram、Facebook、Twitter、Pinterest、LinkedInのソーシャル投稿をスケジュールします。 各プラットフォームに固有のプロパティを選択できます。 例えば、Instagramでは、コンテンツを投稿、ストーリー、リールのいずれにするかを選択できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420242?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506298?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

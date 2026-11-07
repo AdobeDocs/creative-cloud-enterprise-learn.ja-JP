@@ -33,7 +33,7 @@ ht-degree: 0%
 
 Adobe Fireflyを利用したAI生成画像をクリエイティブプロジェクトに追加する方法を説明します。 テキストプロンプトに基づいて画像を生成し、様々なスタイルやコンテンツタイプのオプションを使用して、コンテンツをパーソナライズできます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426933?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506244?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

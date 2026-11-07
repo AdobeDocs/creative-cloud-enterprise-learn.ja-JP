@@ -28,7 +28,7 @@ ht-degree: 0%
 
 Adobe ExpressのGen AIの新機能について説明します。 テキストプロンプトを使用すると、デザインやテンプレートの作成、画像への要素の追加、テキストへの特殊効果の適用を簡単に行うことができます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427018?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506208?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

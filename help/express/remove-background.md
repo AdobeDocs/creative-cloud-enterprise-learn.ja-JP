@@ -33,7 +33,7 @@ ht-degree: 0%
 
 クイックアクションを使用して、ワンクリックで画像から背景を削除する方法を説明します。 背景を削除すると、画像をダウンロードして、複数の目的に使用できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420220?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506205?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

@@ -33,7 +33,7 @@ ht-degree: 0%
 
 画像の特定の領域を消去する方法を説明します。 または、復元ツールを使用して、画像の一部を復元することもできます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427019?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506181?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

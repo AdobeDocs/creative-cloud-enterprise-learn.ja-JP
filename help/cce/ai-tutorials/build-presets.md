@@ -14,4 +14,4 @@ ht-degree: 0%
 
 各画像を1つずつ編集せずに、写真全体の見た目を統一する方法を説明します。 このチュートリアルでは、Lightroomでカラープリセットを作成し、一括処理をFireflyしてバッチ画像にカラーグレーディングを適用する方法を説明します。 ファイルは、元のファイルと同じ形式およびピクセル寸法で戻ります。 チュートリアルを見て、次の撮影に試してみてください。
 
->[!VIDEO](https://video.tv.adobe.com/v/3506009?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506012?captions=jpn&quality=12&learn=on&hidetitle=true)
