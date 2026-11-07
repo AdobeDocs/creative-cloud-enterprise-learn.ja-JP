@@ -14,4 +14,4 @@ ht-degree: 0%
 
 クリエイティブなブリーフを、強力な視覚的な方向性を持つ共有ボードに変え、生成ツールで力任せして電話をかける方法を説明します。 クリエイティブテクノロジストのMary Poplin氏が、Fireflyボードを使用してスケッチやリファレンスを取り込み、選択肢をまとめて作成し、アイデアを編集して、防御に値する2、3方向に絞り込む方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505927?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505949?captions=jpn&quality=12&learn=on&hidetitle=true)

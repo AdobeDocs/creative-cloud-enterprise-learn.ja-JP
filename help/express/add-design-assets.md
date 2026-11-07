@@ -28,7 +28,7 @@ ht-degree: 0%
 
 プロジェクトにビジュアルデザイン要素を追加して、より魅力的で魅力的な要素にする方法を説明します。 デザイン素材、背景、シェイプ、アイコンの4種類の要素があります。 それぞれのエレメントタイプには、選択できる数百の異なるコンポーネントがあります。 各要素は専門的に設計されており、すぐにプロジェクトに追加できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426935?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506154?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

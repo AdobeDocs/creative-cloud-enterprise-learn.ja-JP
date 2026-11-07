@@ -28,7 +28,7 @@ ht-degree: 0%
 
 テンプレートを保存して、チームのブランドキットまたはライブラリと共有する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427098?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506257?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

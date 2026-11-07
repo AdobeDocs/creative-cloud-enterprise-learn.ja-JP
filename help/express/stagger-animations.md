@@ -28,7 +28,7 @@ ht-degree: 0%
 
 アニメーションをずらして、相手の注意を引くための最適なビヘイビアーを作成する方法を説明します。 メッセージを読みやすいように、様々な要素のタイミングを調整します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426981?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506246?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

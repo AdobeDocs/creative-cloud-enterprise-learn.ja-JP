@@ -33,7 +33,7 @@ ht-degree: 0%
 
 ソーシャルメディアビデオテンプレートの使用方法など、ビデオプロジェクトを開始するための様々な方法を学習します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427070?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506118?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

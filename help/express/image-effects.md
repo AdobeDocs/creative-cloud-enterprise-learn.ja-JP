@@ -33,7 +33,7 @@ ht-degree: 0%
 
 クリエイティブプロジェクトに画像や画像効果を追加する様々な方法について説明します。 テンプレート画像を、より適切なAdobe Stockグラフィックに置き換えます。 レイヤーパネルでは、レイヤーの並べ替え、新しい画像の検索、切り抜きの変更を行うことができます。 切り抜きは元に戻せる性質を持っているため、いつでも切り抜きのシェイプを変更できます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420226?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506226?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

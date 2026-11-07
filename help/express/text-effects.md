@@ -30,7 +30,7 @@ ht-degree: 0%
 
 テキストレイヤーの編集、移動、削除、フォントの変更、テキストサイズとレイアウトの調整、テキストの配置、塗りのカラーとアウトラインの変更、ドロップシャドウの追加、シェイプとカットアウトによるテキストの使用など、クリエイティブなプロジェクトにテキストを追加する様々な方法を説明します。 おすすめのフォントはヒントとして提供されます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420222?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506361?captions=jpn&quality=12&learn=on&hidetitle=true)
 
 ## このシリーズの追加のビデオ
 

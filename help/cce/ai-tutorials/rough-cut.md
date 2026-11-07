@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Premiereでインタビューからラフカットを作成し、すべてのクリップをスクラブせずにBロールを高速化する方法について説明します。 テキストベースの編集で文字起こしから会話を選択する方法と、Media Intelligenceが「手で壁画を描く」のように画面上にあるものについて説明してBロールを見つける方法をご覧ください。 どのような場所に何が残るか、どこで切り取られるか、ストーリーがどのように感じられるかはまだ決まっているはずです。
 
->[!VIDEO](https://video.tv.adobe.com/v/3506011?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506022?captions=jpn&quality=12&learn=on&hidetitle=true)
