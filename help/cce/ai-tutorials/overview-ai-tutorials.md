@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -164,12 +164,18 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <em>同じ編集に属する、光の当たるショットを異なる外観にする方法を学ぶ</em>
     <br>
   </td>
-  <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Adobe Premiereの新機能：対話、環境感、ノイズを引き離す" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Adobe Premiereの新機能：会話、環境感、ノイズを引き離す</strong></a>
+    </div>
+    <em>音声を引き離して会話を改善する方法</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 
