@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
+source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -118,8 +118,13 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="生成ツールを使用した画像のクリーンアップと調整" src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>生成ツールで画像をクリーンアップし、適応させる</strong></a>
+    </div>
+    <em>拡張生成および塗りつぶし生成を使用して、アイデアを拡張する方法を説明します</em>
     <br>
   </td>
   <td>
