@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -49,8 +49,13 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="ベクターアートをInDesignレイアウトに配置し、入稿用にパッケージ化する" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>ベクターアートをInDesignレイアウトに配置して、入稿用にパッケージ化する</strong></a>
+    </div>
+    <em>InDesignでAIアシスタントに確認して、印刷レイアウトを確認する方法を説明します</em>
     <br>
   </td>
 </tr>
