@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 055ac3bad810a31a979a88d730e044dcda3241b7
+source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '383'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -149,14 +149,19 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
       <img alt="ラフカットにすばやく取り掛かる" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>すばやくラフカットに取り掛かる</strong></a>
+   <a href="rough-cut.md"><strong>すばやくラフカットに取り掛かる</strong></a>
     </div>
     <em>インタビューからラフカットを作成し、すべてのクリップをスクラブせずにPremiereで高速にBロールする方法を説明します</em>
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="ショット間でカラーを一致させる（カラーホイールは不要）" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>ショット間で色を一致させる – カラーホイールは必要ありません</strong></a>
+    </div>
+    <em>同じ編集に属する、光の当たるショットを異なる外観にする方法を学ぶ</em>
     <br>
   </td>
   <td>
