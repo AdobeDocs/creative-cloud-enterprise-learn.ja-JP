@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: 055ac3bad810a31a979a88d730e044dcda3241b7
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '353'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -39,8 +39,13 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="スケッチからクリーンで編集可能なベクターへ" src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>スケッチからクリーンで編集可能なベクターへ</strong></a>
+    </div>
+    <em>Illustratorでラフスケッチを編集可能なベクターアートワークに変換する方法を説明します</em>
     <br>
   </td>
   <td>
