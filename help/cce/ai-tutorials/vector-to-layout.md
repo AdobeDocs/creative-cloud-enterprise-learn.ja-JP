@@ -14,4 +14,4 @@ ht-degree: 0%
 
 プリンター対応ファイルには、リンク、裁ち落とし、フォント、オーバーセットテキストなど、様々な情報が含まれています。 InDesignでAIアシスタントを依頼して、印刷レイアウトの裁ち落とし、オーバーセットテキスト、および環境にないフォントやリンクをチェックし、修正方法を確認する方法について説明します。 次に、プリフライトで確認し、引き継ぎのためにすべてのアイテムをパッケージ化します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508161?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508180?captions=jpn&quality=12&learn=on&hidetitle=true)

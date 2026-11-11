@@ -16,4 +16,4 @@ ht-degree: 0%
 
 このチュートリアルでは、拡張および塗りの生成を使用してシーンを拡張し、ブロックされた人物を表示する方法と、レイヤーマスクを使用して必要な場所に元のピクセルを復元する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508162?captions=jpn&quality=12&learn=on&hidetitle=true)
