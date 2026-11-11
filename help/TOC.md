@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '976'
+source-wordcount: '1021'
 ht-degree: 3%
 ---
 
@@ -24,12 +24,17 @@ ht-degree: 3%
     + [概要](cce/ai-tutorials/overview-ai-tutorials.md)
     + [平面ベクターアートを再描画することなく、任意の角度に回転](cce/ai-tutorials/turn-flat-vector-art.md)
     + [数時間ではなく数分でシームレスなベクターパターンを作成](cce/ai-tutorials/seamless-vector.md)
+    + [スケッチからクリーンで編集可能なベクターへ](cce/ai-tutorials/sketch-to-clean.md)
     + [昼食前の短い時間から20個の指示](cce/ai-tutorials/one-brief.md)
     + [概要からストーリーボードまで：本番稼働前にビデオの方向性を確認する](cce/ai-tutorials/brief-to-storyboard.md)
     + [素早くレタッチして元のピクセルを維持](cce/ai-tutorials/retouch-faster.md)
     + [撮影全体で一貫したカラーを再現するためのプリセットの作成](cce/ai-tutorials/build-presets.md)
+    + [生成ツールを使用した画像のクリーンアップと調整](cce/ai-tutorials/adapt.md)
+    + [ベクターアートをInDesignレイアウトに配置し、入稿用にパッケージ化する](cce/ai-tutorials/vector-to-layout.md)
     + [カットのギャップを埋める：Bロール、オーディオ、終了が早すぎるクリップ](cce/ai-tutorials/fill-gaps.md)
     + [ラフカットにすばやく取り掛かる](cce/ai-tutorials/rough-cut.md)
+    + [ショット間でカラーを一致させる（カラーホイールは不要）](cce/ai-tutorials/match-color.md)
+    + [Adobe Premiereの新機能：対話、環境感、ノイズを引き離す](cce/ai-tutorials/pull-noise.md)
   + チュートリアル {#ccetutorials}
     + [コンテンツ作成者のAcrobat](cce/acrobat-content-creators.md)
     + [CC LibrariesによるCCワークフローの改善](cce/cc-workflows-cc-libraries.md)

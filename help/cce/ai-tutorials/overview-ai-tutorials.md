@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # エンタープライズ版AIチュートリアルのCreative Cloud
@@ -39,13 +39,23 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="スケッチからクリーンで編集可能なベクターへ" src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>スケッチからクリーンで編集可能なベクターへ</strong></a>
+    </div>
+    <em>Illustratorでラフスケッチを編集可能なベクターアートワークに変換する方法を説明します</em>
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="ベクターアートをInDesignレイアウトに配置し、入稿用にパッケージ化する" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>ベクターアートをInDesignレイアウトに配置して、入稿用にパッケージ化する</strong></a>
+    </div>
+    <em>InDesignでAIアシスタントに確認して、印刷レイアウトを確認する方法を説明します</em>
     <br>
   </td>
 </tr>
@@ -113,8 +123,13 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="生成ツールを使用した画像のクリーンアップと調整" src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>生成ツールで画像をクリーンアップし、適応させる</strong></a>
+    </div>
+    <em>拡張生成および塗りつぶし生成を使用して、アイデアを拡張する方法を説明します</em>
     <br>
   </td>
   <td>
@@ -144,22 +159,33 @@ Creative CloudのAIを使用して、アイデアを見つけ、コンテンツ�
       <img alt="ラフカットにすばやく取り掛かる" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>すばやくラフカットに取り掛かる</strong></a>
+   <a href="rough-cut.md"><strong>すばやくラフカットに取り掛かる</strong></a>
     </div>
     <em>インタビューからラフカットを作成し、すべてのクリップをスクラブせずにPremiereで高速にBロールする方法を説明します</em>
     <br>
   </td>
   <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="ショット間でカラーを一致させる（カラーホイールは不要）" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>ショット間で色を一致させる – カラーホイールは必要ありません</strong></a>
+    </div>
+    <em>同じ編集に属する、光の当たるショットを異なる外観にする方法を学ぶ</em>
     <br>
   </td>
-  <td>
-    <img alt="スペーサー" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Adobe Premiereの新機能：対話、環境感、ノイズを引き離す" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Adobe Premiereの新機能：会話、環境感、ノイズを引き離す</strong></a>
+    </div>
+    <em>音声を引き離して会話を改善する方法</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 
