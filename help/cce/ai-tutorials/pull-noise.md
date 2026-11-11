@@ -14,4 +14,4 @@ ht-degree: 0%
 
 あの風の強い屋上のインタビューは聞きにくい。 それを切る必要はない。 PremiereのエッセンシャルサウンドパネルでAIが強化されたツールを使用して、風の中で録音されたインタビュー音声を修復する方法を説明します。 音声を前方に引き出し、背景のノイズを下げ、ボイストラックを強化し、自分のクリップで編集を完了します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508131?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508143?captions=jpn&quality=12&learn=on&hidetitle=true)
