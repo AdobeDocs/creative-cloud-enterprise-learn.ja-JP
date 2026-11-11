@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Premiereのカラーモードを使用して、同じ編集に属するショットを様々な方法で照らして見せる方法を説明します。 1枚のショットのバランスを取り、同じようなクリップにそのグレードをコピーし、プールの青など特定の色を微調整して、カットごとに一貫した編集を行う方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508128?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508152?captions=jpn&quality=12&learn=on&hidetitle=true)
