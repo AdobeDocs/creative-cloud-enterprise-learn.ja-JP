@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]のリアルなパッケージテンプレートを使用して、カスタムデザインをデザインし、ビジュアル化します。
 
->[!VIDEO](https://video.tv.adobe.com/v/331823?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509332?captions=jpn&hidetitle=true)

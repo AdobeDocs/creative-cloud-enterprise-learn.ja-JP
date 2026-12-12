@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]のインタラクティブ機能、アニメーション、編集可能なアートワークの機能を使用して、財務情報を視覚的に表示します。
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509512?captions=jpn&hidetitle=true)

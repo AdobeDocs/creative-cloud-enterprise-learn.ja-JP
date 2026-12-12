@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]の要素とAfter Effectsのアニメーションスタイルを使用して、テキストに命を吹き込みます。
 
->[!VIDEO](https://video.tv.adobe.com/v/331807?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509296?captions=jpn&hidetitle=true)

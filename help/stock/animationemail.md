@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]とPhotoshopを使用して、ストップアクションのアニメーションをメールで使用できるようにします。
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509476?captions=jpn&hidetitle=true)

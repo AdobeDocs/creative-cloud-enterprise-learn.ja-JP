@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]のさまざまなアセットを組み合わせて、視覚的に魅力的なインフォグラフィックの形式でガイドラインを伝えます。
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509493?captions=jpn&hidetitle=true)

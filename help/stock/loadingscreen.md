@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]のベクターアートワークをカスタマイズして、モバイルアプリの冷たい読み込み画面のアニメーションを作成します。
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509413?captions=jpn&hidetitle=true)
