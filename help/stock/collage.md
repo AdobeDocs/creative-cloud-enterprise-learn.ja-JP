@@ -32,4 +32,4 @@ ht-degree: 0%
 
 注目を集めるポスターを作成します。 Adobe [!DNL Stock]で関連する画像を見つけて、人目を引く3D効果を備えたAdobe Illustratorでコラージュをデザインします。
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509287?captions=jpn&hidetitle=true)

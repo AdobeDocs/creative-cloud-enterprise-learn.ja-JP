@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Adobe [!DNL Stock]の編集可能なベクターを使用して、ニュースレターのグラフィックにアニメーションを追加します。
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509404?captions=jpn&hidetitle=true)

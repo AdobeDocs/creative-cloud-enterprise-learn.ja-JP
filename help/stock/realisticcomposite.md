@@ -30,4 +30,4 @@ ht-degree: 0%
 
 2枚の素晴らしいAdobe [!DNL Stock]の写真を組み合わせて、ソーシャルメディアにユーザーを引き込むことができます。
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509458?captions=jpn&hidetitle=true)
